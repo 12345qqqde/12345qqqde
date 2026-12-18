@@ -10,7 +10,7 @@ Shenzhen Technology University · Data Science and Big Data Technology · Tsien 
 
 I am an undergraduate at Shenzhen Technology University studying Data Science and Big Data Technology, and participate in the Tsien Excellence Engineering Program (TEEP) through Shenzhen X-Institute. My undergraduate work has stayed close to robot hardware: from underactuated grippers and dexterous hands, to lightweight robotic arms and multi-arm collaborative platforms, and have also touched on foot force sensing and local LLM systems.
 
-I care about systems that can be built, tested, and reproduced: how a mechanism is designed, what evidence the experiments leave behind, what a failure reveals, and how the next version improves. I would rather keep reviewable files, parameters, prototype records, and known limitations than a polished claim. Work in progress, competition preparation, and completed verifiable results are written separately.
+I care about systems that can be built, tested, and reproduced: how a mechanism is designed, what evidence the experiments leave behind, what a failure reveals, and how the next version improves. I would rather keep reviewable files, parameters, prototype records, and known limitations than a polished claim. Ongoing work and completed verifiable results are written separately.
 
 ## What I Am Working On
 
@@ -33,7 +33,7 @@ The main line is **lightweight robotic arms and multi-arm collaborative manipula
 
 ## Selected Work
 
-> Completed and verifiable results only; work in progress and competition preparation are listed above.
+> Completed and verifiable results only; ongoing work is listed above.
 
 ### Publications (First Author)
 
@@ -93,7 +93,7 @@ Academic Homepage: https://12345qqqde.github.io/ | Public Email: qushijie644@gma
 
 我是屈士杰，深圳技术大学数据科学与大数据技术专业本科生，通过深圳零一学院参与清华大学钱学森卓越工程师计划（TEEP）。本科阶段一直围着机器人本体打转：从欠驱动夹爪、灵巧手，走到轻量化机械臂与多臂协同平台，也对足底力觉感知和本地大模型系统有所涉猎。
 
-我更关心能被实际制作、测试和复现的系统——结构如何设计，实验留下什么证据，失败暴露了什么问题，下一版如何改进。比起一个漂亮的说法，更愿意留下可回看的文件、参数、样机记录和已知限制。在研的、备赛的、已完成可核对的，我会分开写。
+我更关心能被实际制作、测试和复现的系统——结构如何设计，实验留下什么证据，失败暴露了什么问题，下一版如何改进。比起一个漂亮的说法，更愿意留下可回看的文件、参数、样机记录和已知限制。在做的与已完成可核对的，我会分开写。
 
 ## 现在在做什么
 
@@ -116,7 +116,7 @@ Academic Homepage: https://12345qqqde.github.io/ | Public Email: qushijie644@gma
 
 ## 代表性成果
 
-> 以下是已完成并可核对的部分；在研与备赛方向见上方，不混入本节。
+> 以下是已完成并可核对的部分；其他方向见上方，不混入本节。
 
 ### 论文（第一作者）
 
