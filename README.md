@@ -8,7 +8,7 @@ Shenzhen Technology University · Data Science and Big Data Technology · Tsien 
 
 ## About
 
-I am an undergraduate at Shenzhen Technology University studying Data Science and Big Data Technology, and participate in the Tsien Excellence Engineering Program (TEEP) through Shenzhen X-Institute. My undergraduate work has stayed close to robot hardware: from underactuated grippers and dexterous hands, to lightweight robotic arms and multi-arm collaborative platforms, and more recently to foot force sensing and local LLM systems.
+I am an undergraduate at Shenzhen Technology University studying Data Science and Big Data Technology, and participate in the Tsien Excellence Engineering Program (TEEP) through Shenzhen X-Institute. My undergraduate work has stayed close to robot hardware: from underactuated grippers and dexterous hands, to lightweight robotic arms and multi-arm collaborative platforms, and have also touched on foot force sensing and local LLM systems.
 
 I care about systems that can be built, tested, and reproduced: how a mechanism is designed, what evidence the experiments leave behind, what a failure reveals, and how the next version improves. I would rather keep reviewable files, parameters, prototype records, and known limitations than a polished claim. Work in progress, competition preparation, and completed verifiable results are written separately.
 
@@ -19,8 +19,6 @@ The main line is **lightweight robotic arms and multi-arm collaborative manipula
 - **Arm engineering**: six-axis arm configuration and mass allocation, URDF/RViz description, forward and inverse kinematics and workspace analysis, CAN servo and host integration. The public repository also documents current limitations (active axis count, joint limits, recalibration, current limiting, and watchdog).
 - **Metrics and conventions**: align the denominator, numerator, test pose, and constraints before re-weighing, re-testing, and reporting numbers; simulation values, measured values, and material specifications are kept separate.
 - **Engineering records**: design, simulation, debugging, and testing written as verifiable versions and evidence, with open items marked as open.
-- **Foot force sensing and low-noise gait (early-stage)**: specification review and topic scoping for force-acoustic proxies with a PaXini foot multi-dimensional tactile sensor; the bench tool runs on synthetic data, not yet on hardware.
-- **Offline knowledge-base consistency checker (competition prep)**: for the Build on SGLang hackathon, an offline, read-only, human-approved consistency checker for the Obsidian vault; the design is set, the event has not started.
 - **Recent project**: *[A Home for Robots](https://github.com/12345qqqde/a-home-for-robots)* (DDC 2026 hackathon, published December 2026), completed as **team leader** — connecting heterogeneous robot bodies to one compute and information stack so they can borrow capabilities from one another; the repository contains three independently runnable subprojects with startup and reproduction instructions.
 
 ## Research Focus
@@ -29,8 +27,8 @@ The main line is **lightweight robotic arms and multi-arm collaborative manipula
 - Thin-object manipulation, constrained-space grasping, scooping, pinching, lifting, and enveloping actions
 - Lightweight robotic arms, dexterous manipulation platforms, multi-arm collaborative operation, and physical validation
 - GelSight-based visuotactile perception, object reconstruction, control verification, and URDF / ROS / RViz / MuJoCo workflows
-- Foot force feedback and low-noise humanoid gait: sensor specification review, force-acoustic proxies, plantar distribution, and center of mass
-- Local LLM systems and knowledge-base engineering: self-hosted SGLang offline inference, structured-output constraints, and consistency diagnosis of multi-agent writes
+- Foot force feedback and low-noise humanoid gait
+- Local LLM systems and knowledge-base engineering
 - Multi-agent reinforcement learning, distributed training, and RAG-based application systems
 
 ## Selected Work
@@ -93,7 +91,7 @@ Academic Homepage: https://12345qqqde.github.io/ | Public Email: qushijie644@gma
 
 ## 关于我
 
-我是屈士杰，深圳技术大学数据科学与大数据技术专业本科生，通过深圳零一学院参与清华大学钱学森卓越工程师计划（TEEP）。本科阶段一直围着机器人本体打转：从欠驱动夹爪、灵巧手，走到轻量化机械臂与多臂协同平台，再往足底力觉感知和本地大模型系统延伸。
+我是屈士杰，深圳技术大学数据科学与大数据技术专业本科生，通过深圳零一学院参与清华大学钱学森卓越工程师计划（TEEP）。本科阶段一直围着机器人本体打转：从欠驱动夹爪、灵巧手，走到轻量化机械臂与多臂协同平台，也对足底力觉感知和本地大模型系统有所涉猎。
 
 我更关心能被实际制作、测试和复现的系统——结构如何设计，实验留下什么证据，失败暴露了什么问题，下一版如何改进。比起一个漂亮的说法，更愿意留下可回看的文件、参数、样机记录和已知限制。在研的、备赛的、已完成可核对的，我会分开写。
 
@@ -104,8 +102,6 @@ Academic Homepage: https://12345qqqde.github.io/ | Public Email: qushijie644@gma
 - **机械臂工程**：六轴臂的构型与质量分配、URDF/RViz 描述、正逆运动学与工作空间分析、CAN 伺服与上位机集成；公开工程里也如实记着当前限制（主动轴数量、关节限位、需重新标定、电流限幅与看门狗）。
 - **指标与口径**：先统一分母、分子、测试姿态与约束，再复称、复测、报数；仿真值、实测值和材料表述分开，不混用。
 - **工程记录**：把设计—仿真—调试—实测写成可核对的版本与证据，未闭环的项标成未闭环。
-- **足底力觉与低噪声步态（前期研究）**：用帕西尼足底多维触觉传感器做规格核对与力—声代理量的选题论证，台架工具已在合成数据上跑通，尚未上真机。
-- **SGLang 离线知识库诊断器（备赛）**：面向 Build on SGLang 黑客松，做离线、只读、人审才写回的 Obsidian 库一致性诊断器；方案已定案，尚未开赛。
 - **近期项目**：2026 年 12 月公开的 DDC 2026 黑客松作品《[一群机器人，一个家](https://github.com/12345qqqde/a-home-for-robots)》，作为**队长**带队完成——把三台异构本体接到同一套算力和同一套信息上，让它们互相借能力；仓库含三个可独立运行的子项目、启动说明与复现步骤。
 
 ## 研究方向
@@ -114,8 +110,8 @@ Academic Homepage: https://12345qqqde.github.io/ | Public Email: qushijie644@gma
 - 轻薄物体抓取、受限空间操作，以及铲取、捏取、抬升、包络等具体动作
 - 轻量化机械臂、灵巧操作平台、多机械臂协同操作与实体样机验证
 - GelSight 视触觉感知、物体重构与控制验证；URDF、ROS/RViz、MuJoCo 工作流
-- 足底力觉闭环与低噪声人形步态：传感器规格核对、力—声代理量、足底分布与重心
-- 本地大模型系统与知识库工程：自建 SGLang 离线推理、结构化输出约束、多 agent 写入的一致性诊断
+- 足底力觉闭环与低噪声人形步态
+- 本地大模型系统与知识库工程
 - 多智能体强化学习、分布式训练与 RAG 应用系统
 
 ## 代表性成果
